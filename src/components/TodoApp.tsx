@@ -15,7 +15,7 @@ export function TodoApp() {
   }
 
   return (
-    <div className="max-w-3xl w-full mx-auto">
+    <div className="max-w-3xl w-full">
       <div className="bg-white rounded-3xl shadow-2xl overflow-hidden border border-gray-100">
         {/* Header Section */}
         <div className="bg-gray-50/50 p-8 border-b border-gray-100">
