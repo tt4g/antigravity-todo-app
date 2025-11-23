@@ -38,7 +38,7 @@ export function TodoItem({ todo }: TodoItemProps) {
   }
 
   return (
-    <div className="flex items-center gap-3 p-3 bg-white rounded-lg shadow-sm border border-gray-100 group hover:shadow-md transition-all">
+    <div className="flex items-center gap-3 p-3 bg-white rounded-lg shadow-sm border border-gray-100 group hover:shadow-md transition-all animate-in fade-in slide-in-from-bottom-2 duration-300">
       <input
         type="checkbox"
         checked={todo.completed}
