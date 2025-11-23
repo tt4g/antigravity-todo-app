@@ -38,12 +38,12 @@ export function TodoItem({ todo }: TodoItemProps) {
   }
 
   return (
-    <div className="flex items-center gap-3 p-3 bg-white rounded-lg shadow-sm border border-gray-100 group hover:shadow-md transition-all animate-in fade-in slide-in-from-bottom-2 duration-300">
+    <div className="flex items-center gap-4 p-4 bg-white rounded-xl shadow-sm border border-gray-100 group hover:shadow-md hover:border-indigo-100 transition-all animate-in fade-in slide-in-from-bottom-2 duration-300">
       <input
         type="checkbox"
         checked={todo.completed}
         onChange={toggleTodo}
-        className="w-5 h-5 text-blue-600 rounded border-gray-300 focus:ring-blue-500 cursor-pointer"
+        className="w-5 h-5 text-indigo-600 rounded-md border-gray-300 focus:ring-indigo-500 cursor-pointer transition-colors"
       />
 
       {isEditing ? (
