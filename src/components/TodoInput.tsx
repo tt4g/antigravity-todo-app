@@ -1,14 +1,14 @@
-import { useSetAtom } from 'jotai'
-import { useState } from 'react'
-import { todosAtom } from '../store/todoStore'
+import { useSetAtom } from "jotai";
+import { useState } from "react";
+import { todosAtom } from "../store/todoStore";
 
 export function TodoInput() {
-  const [text, setText] = useState('')
-  const setTodos = useSetAtom(todosAtom)
+  const [text, setText] = useState("");
+  const setTodos = useSetAtom(todosAtom);
 
   const handleSubmit = (e: React.FormEvent) => {
-    e.preventDefault()
-    if (!text.trim()) return
+    e.preventDefault();
+    if (!text.trim()) return;
 
     setTodos((prev) => [
       ...prev,
@@ -17,9 +17,9 @@ export function TodoInput() {
         text: text.trim(),
         completed: false,
       },
-    ])
-    setText('')
-  }
+    ]);
+    setText("");
+  };
 
   return (
     <form onSubmit={handleSubmit} className="flex gap-3">
@@ -37,5 +37,5 @@ export function TodoInput() {
         追加
       </button>
     </form>
-  )
+  );
 }

@@ -1,4 +1,4 @@
-import { atomWithStorage } from 'jotai/utils'
+import { atomWithStorage } from "jotai/utils";
 
 export interface Todo {
   id: string;
@@ -6,4 +6,4 @@ export interface Todo {
   completed: boolean;
 }
 
-export const todosAtom = atomWithStorage<Todo[]>('todos', [])
+export const todosAtom = atomWithStorage<Todo[]>("todos", []);

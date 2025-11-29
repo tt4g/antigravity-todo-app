@@ -1,18 +1,18 @@
-import { useAtomValue, useSetAtom } from 'jotai'
-import { todosAtom } from '../store/todoStore'
-import { TodoInput } from './TodoInput'
-import { TodoItem } from './TodoItem'
+import { useAtomValue, useSetAtom } from "jotai";
+import { todosAtom } from "../store/todoStore";
+import { TodoInput } from "./TodoInput";
+import { TodoItem } from "./TodoItem";
 
 export function TodoApp() {
-  const todos = useAtomValue(todosAtom)
-  const setTodos = useSetAtom(todosAtom)
+  const todos = useAtomValue(todosAtom);
+  const setTodos = useSetAtom(todosAtom);
 
-  const activeTodos = todos.filter((t) => !t.completed)
-  const completedTodos = todos.filter((t) => t.completed)
+  const activeTodos = todos.filter((t) => !t.completed);
+  const completedTodos = todos.filter((t) => t.completed);
 
   const clearCompleted = () => {
-    setTodos((prev) => prev.filter((t) => !t.completed))
-  }
+    setTodos((prev) => prev.filter((t) => !t.completed));
+  };
 
   return (
     <div className="max-w-3xl w-full">
@@ -35,8 +35,12 @@ export function TodoApp() {
           <div className="space-y-4">
             {todos.length === 0 && (
               <div className="text-center py-16 text-gray-400 bg-white/50 rounded-2xl border-2 border-dashed border-gray-200">
-                <p className="text-lg font-medium text-gray-500">タスクがありません</p>
-                <p className="text-sm mt-2 text-gray-400">新しいタスクを追加して始めましょう</p>
+                <p className="text-lg font-medium text-gray-500">
+                  タスクがありません
+                </p>
+                <p className="text-sm mt-2 text-gray-400">
+                  新しいタスクを追加して始めましょう
+                </p>
               </div>
             )}
 
@@ -51,6 +55,7 @@ export function TodoApp() {
                     完了済み
                   </h2>
                   <button
+                    type="button"
                     onClick={clearCompleted}
                     className="text-xs font-medium text-red-500 hover:text-red-600 hover:bg-red-50 px-3 py-1.5 rounded-lg transition-colors"
                   >
@@ -68,5 +73,5 @@ export function TodoApp() {
         </div>
       </div>
     </div>
-  )
+  );
 }
